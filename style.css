@@ -1,0 +1,57 @@
+body {
+  font-family: Arial;
+  background: rgba(0, 0, 255, 0.147);
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.week {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.day {
+  background: yellow;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.day h2 {
+  cursor: pointer;
+}
+
+input {
+  width: 65%;
+  padding: 6px;
+}
+
+button {
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+.checked {
+  text-decoration: line-through;
+  color: blue;
+}
+
+.day input,.day button,.day ul {
+  display: none;
+  margin-top: 10px;
+}
+
+.day.open input,.day.open button,.day.open ul {
+  display: block;
+}
